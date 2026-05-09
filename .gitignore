@@ -1,0 +1,6 @@
+app/__pycache__
+app/agents/__pycache__
+app/database/__pycache__
+app/models/__pycache__
+app/tools/__pycache__
+app/utils/__pycache__
